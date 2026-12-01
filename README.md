@@ -70,7 +70,7 @@ Our philosophy is simple:
 <table>
   <tr>
     <td width="160" valign="top">
-      <img src="images/people/faruk.jpg" width="140" alt="Student Name"><br>
+      <img src="images/people/Chad_Bishop_profile _picture.jpg" width="140" alt="Student Name"><br>
     </td>
     <td valign="top">
       <b>Chad Bishop</b> - <i>Ph.D. Graduate Research Assistant</i><br>
