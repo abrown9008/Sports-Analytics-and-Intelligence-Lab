@@ -70,6 +70,19 @@ Our philosophy is simple:
 <table>
   <tr>
     <td width="160" valign="top">
+      <img src="images/people/faruk.jpg" width="140" alt="Student Name"><br>
+    </td>
+    <td valign="top">
+      <b>Chad Bishop</b> - <i>Ph.D. Graduate Research Assistant</i><br>
+      "My background is in mechanical engineering and performance testing, and my research interests include statistical process monitoring, machine learning, and predictive modeling. I am particularly interested in developing statistical methods to detect meaningful changes in complex systems, whether monitoring the performance of mechanical systems or evaluating an athlete's performance and risk of injury."
+    </td>
+  </tr>
+</table>
+
+
+<table>
+  <tr>
+    <td width="160" valign="top">
       <img src="images/people/jafaar.jpg" width="140" alt="Student Name"><br>
     </td>
     <td valign="top">
